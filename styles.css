@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.jetbrains-mono {
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+  font-family: "jetBrains Mono", monospace;
+  background-color: #dddddd;
+}
+
+div {
+  display: block;
+}
+
+.container {
+  max-width: 400px;
+  width: 50vw;
+  margin: 20px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0px 3px darkgrey;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+hr {
+  flex-shrink: 1;
+  color: darkgrey;
+  margin-bottom: 20px;
+}
+
+form {
+  width: 100%;
+}
+
+.inputField {
+  border-radius: 5px;
+  width: calc(100% - 12px);
+  padding: 5px;
+  margin: 10px 0;
+}
+
+.inputFieldSelector {
+  width: 100%;
+  padding: 5px;
+  margin: 10px 0;
+}
+
+fieldset {
+  border-radius: 5px;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+textarea {
+  width: calc(100% - 12px);
+  margin-top: 10px;
+  padding: 5px;
+}
+
+input, textarea, select {
+  border-radius: 5px;
+}
+
+input:focus, textarea:focus, select:focus {
+  background-color: #d3e0f6;
+}
+
+input textarea, select:invalid {
+  border: 2px solid crimson;
+}
+
+input:valid {
+  border: 2px solid green;
+}
+
+button {
+  cursor: pointer;
+  background-color: #125D98;
+  color: whitesmoke;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #3C8DAD;
+}
+
+input + span {
+  position: relative;
+}
+
+input:first-of-type {
+  border-radius: 0;
+}
+
+input + span::before {
+  position: absolute;
+  right: -20px;
+  top: 5px;
+}
+
+input:invalid + span::before {
+  content: "✖";
+  color: red;
+}
+
+input:valid + span::before {
+  content: "✓";
+  color: green;
+}
+
+input[type="text"], input[type="email"] {
+  width: 100%;
+  box-sizing: border-box;
+  height: 28px;
+}
+
+input:focus, textarea:focus {
+  border: 1px dotted teal;
+}
+
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+}
+
+.radio-group label {
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  border-color: lavender;
+}
+
+.radio-group input[type="radio"]:checked {
+  color: #125D98;
+  border-color: lavender;
+  background-color: lightgrey;
+  box-shadow: 0 0 3px grey;
+}
+
+.radio-group input[type="radio"]:checked + label {
+  color: #125D98;
+}
+
+label {
+  display: inline-block;
+}
